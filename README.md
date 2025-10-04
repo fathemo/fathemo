@@ -1,28 +1,37 @@
-# Hi there 👋
+# 👋 Hi there! I'm FatemeH
 
-## About Me 🚀
+✨ Passionate front-end developer with a growing interest in UI/UX design. I'm excited to be on this journey of learning and growth in the world of web development.
 
-Hi! I'm FatemeH 👩‍💻, a passionate Front-end Developer specializing in building responsive and dynamic web applications. I enjoy crafting clean, efficient solutions that deliver exceptional user experiences.
+## 📱 About Me
 
-## Skills 🧠
+👩‍💻 Front-end Developer focusing on creating beautiful, responsive interfaces
+🎯 Currently diving deep into React ecosystem
+🖌️ Enthusiastic about UI/UX design with Figma
+⭐ Always eager to learn and improve my skills
 
-![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![jQuery](https://img.shields.io/badge/-jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+## 💪 Skills
 
-## Currently Learning 📚
+#### ⚡ Programming Languages & Technologies
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SCSS](https://img.shields.io/badge/scss-%FF6699.svg?style=for-the-badge&logo=sass&logoColor=white)
 
-🌱 Mastering React ecosystem and modern front-end development practices
+#### 🎨 Design Tools
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-## Get in Touch 📬
+## 📚 Learning Journey
 
-[Email](fmodarresi126@gmail.com)
+Currently exploring:
+🔍 React ecosystem and modern front-end development practices
+💫 Advanced CSS techniques and animations
+🖼️ UI/UX design principles with Figma
+📱 Best practices for responsive web design
 
-## Fun Facts ⚡
+## 📲 Get in Touch
 
-💻 Always looking for innovative solutions
-🎯 Passionate about clean code and best practices
-📚 Constantly learning and improving skills
+Feel free to connect with me:
+
+[![Email Badge](https://img.shields.io/badge/-Email-c14438?style=flat-square&logo=Gmail&logoColor=white)](mailto:fmodarresi126@gmail.com)
+
